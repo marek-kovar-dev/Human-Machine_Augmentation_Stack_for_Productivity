@@ -1,4 +1,4 @@
-p# Human–Machine Augmentation Stack for Productive Sovereignty
+# Human–Machine Augmentation Stack for Productive Sovereignty
 
 **An open reference architecture for human-proximate modular distal effectors (EOAT), fault-contained safety islands, local shared control, and physically segregated neural/bio-compute data planes.**
 
@@ -109,7 +109,7 @@ The core technical contribution is a **human-proximate modular distal end-effect
 
 This repository covers only the **engineering and systems-architecture specification**. For the economic rationale, governance principles, and philosophical origins behind productive sovereignty:
 
-* **Full Technical Preprint (Zenodo):** M. Kovar, *Human–Machine Augmentation Stack for Productive Sovereignty: Reference Architecture, Modular Distal Effectors, and Tiered Controls*, Dec. 2026 — [Zenodo Record](<https://doi.org/10.5281/zenodo.25367444>)
+* **Full Technical Preprint (Zenodo):** M. Kovar, *Human–Machine Augmentation Stack for Productive Sovereignty: Reference Architecture, Modular Distal Effectors, and Tiered Controls*, Dec. 2026 — [Zenodo Record](<https://doi.org/10.5281/zenodo.25367443>)
 * **Companion Policy & Economics White Paper (Zenodo):** M. Kovar, *A White Paper on Human Augmentation for Economy Productivity Shift, Human-Machine Interaction, Sovereignty and Individual Agency Preservation*, Jul. 2026 — [doi:10.5281/zenodo.21526826](https://doi.org/10.5281/zenodo.21526826) *(concept DOI for all versions: [10.5281/zenodo.21526825](https://doi.org/10.5281/zenodo.21526825))*
 * **Origin & Governance Charter Repository:** [Declration of Human Cybernization](<https://github.com/marek-kovar-dev/human-cyborg-principles/blob/main/DECLARATION%20v1.0.md>)
 
@@ -124,7 +124,7 @@ This repository covers only the **engineering and systems-architecture specifica
   year        = {2026},
   month       = dec,
   type        = {Engineering / Systems-Architecture Preprint},
-  note        = {https://doi.org/10.5281/zenodo.25367444}
+  note        = {https://doi.org/10.5281/zenodo.25367443}
 }
 ```
 
