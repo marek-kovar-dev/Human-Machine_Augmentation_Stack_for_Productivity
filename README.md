@@ -1,5 +1,7 @@
 # Human–Machine Augmentation Stack for Productive Sovereignty
 
+**Industrial tool-changer safety brought to the human body—where ML confidence never grants safety authority, safety MCUs never parse JSON or heap PKI, and mechanical rescue works gloved, one-handed, and under load.**
+
 **An open reference architecture for human-proximate modular distal effectors (EOAT), fault-contained safety islands, local shared control, and physically segregated neural/bio-compute data planes.**
 
 * **Author:** Marek Kovar (Independent Researcher)
@@ -12,6 +14,14 @@
 ![L0–L8 Human–Machine Augmentation Reference Architecture & Isolation Boundaries](figure-1-reference-architecture.jpeg)
 
 > **Fig. 1.** L0–L8 human–machine augmentation reference architecture, fault-containment islands (Island P, Island C, and Island S), ISA/IEC 62443 safety conduit, P1–P4 distal EOAT energy/rescue boundaries, and physically segregated L8 data planes (Pipe O, Pipe A, and Pipe B).
+
+---
+
+**TL;DR for engineers:**
+
+1. **Safety MCUs shall not parse JSON or run heap-based PKI inside the safety cycle** — only fixed-length PDUs over an ISA/IEC 62443 black channel.
+2. **Instantaneous zero torque is not a universal safe state** on a load-bearing wearable — the Physical Ripcord is distinct from, and must never veto, an Independent Mechanical Escape.
+3. **ML confidence is never a safety credential** — a high-confidence intent score does not inherit the authority of a hardwired interlock.
 
 ---
 
