@@ -4,6 +4,7 @@ p# Human–Machine Augmentation Stack for Productive Sovereignty
 
 * **Author:** Marek Kovar (Independent Researcher)
 * **Full Technical Manuscript (PDF, Dec. 2026):** [Download on Zenodo](<https://doi.org/10.5281/zenodo.25367443>)
+* **Companion policy paper:** [10.5281/zenodo.21526826](https://doi.org/10.5281/zenodo.21526826)
 * **Status:** Open Reference Architecture / Engineering Working Spec (`v1.0`) — *Informative engineering touchpoints only; not a declaration of conformity, SIL, PL, or HFT.*
 
 ---
