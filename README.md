@@ -9,7 +9,8 @@
 
 ---
 
-![L0–L8 Human–Machine Augmentation Reference Architecture & Isolation Boundaries](4964BB57-9C7F-4BD5-A37A-7EA9130B30D0.jpeg)
+![L0–L8 Human–Machine Augmentation Reference Architecture & Isolation Boundaries](figure-1-reference-architecture.jpeg
+)
 
 > **Fig. 1.** L0–L8 human–machine augmentation reference architecture, fault-containment islands (Island P, Island C, and Island S), ISA/IEC 62443 safety conduit, P1–P4 distal EOAT energy/rescue boundaries, and physically segregated L8 data planes (Pipe O, Pipe A, and Pipe B).
 
@@ -85,13 +86,10 @@ The core technical contribution is a **human-proximate modular distal end-effect
 ```text
 .
 ├── README.md                                        # Architecture overview (this file)
-├── figures/
-│   └── Figure_1_L0_L8_Reference_Architecture.jpg    # High-res L0–L8 & isolation block diagram
-├── schemas/
-│   └── tool-manifest.example.json                   # Annex B non-safety T2+ manifest example (RFC 8259)
-├── specs/
-│   ├── state-logic.md                               # Annex C normal swap, fault, and rescue state logic
-│   └── qualification-matrix.md                      # Section XV.E pass/fail criteria & Annex G test protocols
+├── figure-1-reference-architecture.jpeg             # High-res L0–L8 & isolation block diagram
+├── tool-manifest.example.json                       # Annex B non-safety T2+ manifest example (RFC 8259)
+├── state-logic.md                                   # Annex C normal swap, fault, and rescue state logic
+├── qualification-matrix.md                          # Section XV.E pass/fail criteria & Annex G test protocols
 └── LICENSE
 ```
 
@@ -111,7 +109,7 @@ This repository covers only the **engineering and systems-architecture specifica
 
 * **Full Technical Preprint (Zenodo):** M. Kovar, *Human–Machine Augmentation Stack for Productive Sovereignty: Reference Architecture, Modular Distal Effectors, and Tiered Controls*, Dec. 2026 — [Zenodo Record](<https://doi.org/10.5281/zenodo.25367443>)
 * **Companion Policy & Economics White Paper (Zenodo):** M. Kovar, *A White Paper on Human Augmentation for Economy Productivity Shift, Human-Machine Interaction, Sovereignty and Individual Agency Preservation*, Jul. 2026 — [doi:10.5281/zenodo.21526826](https://doi.org/10.5281/zenodo.21526826) *(concept DOI for all versions: [10.5281/zenodo.21526825](https://doi.org/10.5281/zenodo.21526825))*
-* **Origin & Governance Charter Repository:** [Declration of Human Cybernization](<https://github.com/marek-kovar-dev/human-cyborg-principles/blob/main/DECLARATION%20v1.0.md>)
+* **Origin & Governance Charter Repository:** [Declaration of Human Cybernization](<https://github.com/marek-kovar-dev/human-cyborg-principles/blob/main/DECLARATION%20v1.0.md>)
 
 ---
 
