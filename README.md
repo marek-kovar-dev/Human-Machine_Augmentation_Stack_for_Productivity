@@ -8,7 +8,7 @@
 
 ---
 
-![L0–L8 Human–Machine Augmentation Reference Architecture & Isolation Boundaries](figures/Figure_1_L0_L8_Reference_Architecture.jpg)
+![L0–L8 Human–Machine Augmentation Reference Architecture & Isolation Boundaries](main/4964BB57-9C7F-4BD5-A37A-7EA9130B30D0.jpeg)
 
 > **Fig. 1.** L0–L8 human–machine augmentation reference architecture, fault-containment islands (Island P, Island C, and Island S), ISA/IEC 62443 safety conduit, P1–P4 distal EOAT energy/rescue boundaries, and physically segregated L8 data planes (Pipe O, Pipe A, and Pipe B).
 
