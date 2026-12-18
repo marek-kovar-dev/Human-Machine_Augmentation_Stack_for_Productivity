@@ -3,7 +3,7 @@
 **An open reference architecture for human-proximate modular distal effectors (EOAT), fault-contained safety islands, local shared control, and physically segregated neural/bio-compute data planes.**
 
 * **Author:** Marek Kovar (Independent Researcher)
-* **Full Technical Manuscript (PDF, Dec. 2026):** [Download on Zenodo](<URL-TO-TECHNICAL-PAPER-ZENODO-DOI>)
+* **Full Technical Manuscript (PDF, Dec. 2026):** [Download on Zenodo](<https://doi.org/10.5281/zenodo.25367443>)
 * **Status:** Open Reference Architecture / Engineering Working Spec (`v1.0`) — *Informative engineering touchpoints only; not a declaration of conformity, SIL, PL, or HFT.*
 
 ---
@@ -123,7 +123,6 @@ This repository covers only the **engineering and systems-architecture specifica
   year        = {2026},
   month       = dec,
   type        = {Engineering / Systems-Architecture Preprint},
-  note        = {Zenodo DOI pending}
 }
 ```
 
