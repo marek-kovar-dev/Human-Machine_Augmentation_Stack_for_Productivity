@@ -87,5 +87,57 @@ entrapment / entanglement / jam / dangerous load-bearing coupling
 
 ## 3. Minimum HITL Ablation Baseline (Section XV.C)
 
-```text
-Human | Exo + FixedTool | Exo + ModularTool | + Copilot | + sEMG
+> Source: _Human–Machine Augmentation Stack for Productive Sovereignty: Reference Architecture, Modular Distal_ — Section XV (Evaluation Harness), subsections C and E, and Annex G. Text extracted verbatim from the white paper; table and formula re-typeset as Markdown.
+
+---
+
+## XV.C Human-in-the-Loop Evaluation
+
+The minimum ablation comparison is
+
+$
+$
+
+The task set contains standardized multi-step maintenance with injected exceptions. Measures include task time, rework, tool-selection error, relevant biomechanical proxies, workload, mode error, procedure recovery, wrong-enable events, nuisance protective events, and usability. Human-factor trials explicitly test gloved, single-hand, constrained-view, kneeling/reaching, and load-bearing conditions. The participant must be able to execute the intended rescue path from the poses that the system permits.
+
+---
+
+## XV.E Illustrative Pass/Fail Criteria \[S\]
+
+| Test | Illustrative pass condition |
+| --- | --- |
+| Partial mate | AUX and MAIN remain off until qualified lock/presence dwell |
+| AUX single fault | No actuator/heater/process-energy start or sustain |
+| MAIN enable | Impossible before full conjunction |
+| Welded MAIN device | Weld detected/mitigated; upstream isolation or equivalent; normal unlock inhibited |
+| Malformed/stale/replayed safety PDU | Default deny; no ENABLE_ACTIVE |
+| Unsigned/invalid T2 manifest | MAIN remains isolated |
+| Wrong tool | Zero ENABLE_ACTIVE occurrences in supervised qualification set; not a claim of zero residual risk |
+| Dock absent | Normal process unlock denied |
+| Residual energy | Normal process unlock denied |
+| Load unsupported | Normal process unlock denied |
+| Jammed wearer/tool | Independent mechanical escape remains operable |
+| Ripcord under CPU/network fault | Hazardous process energy transition and command inhibition remain local |
+| Interrupted update | SAFE; MAIN isolated; known-good recovery path available |
+| Logger failure | Rescue and safety actuation unaffected |
+| Class B gateway fault | No Class B path can command production T1–T3 effector |
+
+---
+
+## Annex G — Test Protocol Outlines
+
+**Protocol G-A** qualifies mechanical mating, lock indication, rescue release, repeatability and endurance. The rescue test includes contamination, gloves, one-hand use, constrained posture and jam/load-bearing conditions.
+
+**Protocol G-B** qualifies the two rails. It verifies AUX energy limitation, isolation/barrier behavior, backfeed and inductive transients, MAIN off-state voltage, partial mating, reverse polarity, brownout, welded MAIN switching element and upstream isolation.
+
+**Protocol G-C** qualifies identity/security: malformed JSON outside L6, invalid signatures, T3 challenge-response failure, revocation, stale/replayed fixed PDU, wrong tool/session binding and authorization expiry.
+
+**Protocol G-D** qualifies dock gating and residual energy. Electrical, pneumatic, spring, rotational and thermal hazards are injected individually and in combinations.
+
+**Protocol G-E** qualifies safety and human factors: Ripcord, emergency stop where present, protective stop, mechanical escape, mode error, nuisance activation, inaccessible Ripcord, load-bearing pose and AP/network failure.
+
+**Protocol G-F** qualifies firmware maintenance: update attempt during ENABLE_ACTIVE, update with residual energy, interrupted update, corrupt image, invalid signature, anti-rollback/recovery conflict and loss of the application processor.
+
+**Protocol G-G** qualifies common-cause assumptions: shared power, clock, connector ground, firmware component and thermal-enclosure faults.
+
+**Protocol G-H** qualifies Pipe separation. Production tests verify raw Class A uplink disabled by default and verify that no Class B connection can close a control loop onto T1–T3 productive effectors.
