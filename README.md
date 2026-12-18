@@ -1,4 +1,4 @@
-# Human–Machine Augmentation Stack for Productive Sovereignty
+p# Human–Machine Augmentation Stack for Productive Sovereignty
 
 **An open reference architecture for human-proximate modular distal effectors (EOAT), fault-contained safety islands, local shared control, and physically segregated neural/bio-compute data planes.**
 
@@ -123,7 +123,7 @@ This repository covers only the **engineering and systems-architecture specifica
   year        = {2026},
   month       = dec,
   type        = {Engineering / Systems-Architecture Preprint},
-  note.       = {https://doi.org/10.5281/zenodo.25367444}
+  note        = {https://doi.org/10.5281/zenodo.25367444}
 }
 ```
 
