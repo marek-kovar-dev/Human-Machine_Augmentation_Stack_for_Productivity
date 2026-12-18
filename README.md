@@ -110,7 +110,7 @@ This repository covers only the **engineering and systems-architecture specifica
 
 * **Full Technical Preprint (Zenodo):** M. Kovar, *Human–Machine Augmentation Stack for Productive Sovereignty: Reference Architecture, Modular Distal Effectors, and Tiered Controls*, Dec. 2026 — [Zenodo Record](<https://doi.org/10.5281/zenodo.25367444>)
 * **Companion Policy & Economics White Paper (Zenodo):** M. Kovar, *A White Paper on Human Augmentation for Economy Productivity Shift, Human-Machine Interaction, Sovereignty and Individual Agency Preservation*, Jul. 2026 — [doi:10.5281/zenodo.21526826](https://doi.org/10.5281/zenodo.21526826) *(concept DOI for all versions: [10.5281/zenodo.21526825](https://doi.org/10.5281/zenodo.21526825))*
-* **Origin & Governance Charter Repository:** [Cybernization Manifesto & Bill of Augmentation Rights](<URL-TO-ORIGIN-MANIFESTO-REPO>)
+* **Origin & Governance Charter Repository:** [Declration of Human Cybernization](<https://github.com/marek-kovar-dev/human-cyborg-principles/blob/main/DECLARATION%20v1.0.md>)
 
 ---
 
